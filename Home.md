@@ -1,6 +1,6 @@
 Welcome to the Amos QuickCheck wiki!
 
-This is the place where we put documentation of our software and our project.
+This is the place where we put documentation of our software and our project. You can also link README pages or other Documents in the Github Repository.
 
 For an example of how this wiki could look like, see the [VSCode wiki]( https://github.com/microsoft/vscode/wiki/).
 
