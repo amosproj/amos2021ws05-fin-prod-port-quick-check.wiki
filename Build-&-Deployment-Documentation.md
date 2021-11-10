@@ -1,6 +1,41 @@
-<h1 align="center">Financial Portfolio Quick Check | AMOS Project 5</h1>
+<!-- TABLE OF CONTENTS -->
+<details open="open">
+  <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
+  <ol>
+    <li><a href="#introduction">Introduction</a></li>
+    <li><a href="#project-repository">Project Repository</a></li>
+    <li><a href="#build-process">Build Process</a></li>
+    <li><a href="#deployment">Deployment</a></li>
+    <li><a href="#launching">Launching</a></li>
+    <li><a href="#testing-of-functions">Testing of Functions</a></li>
+    <li><a href="#foobar">Foobar</a></li>
+  </ol>
+</details>
 
-<p align="center">
-  <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Deliverables/2021-10-27_sprint-01-team-logo.png">
-    <img src="Deliverables/2021-10-27_sprint-01-team-logo.png" alt="Logo" width="350" height="350">
-  </a>
+
+<!-- INTRODUCTION -->
+## Introduction
+
+
+<!-- PROJECT REPOSITORY -->
+## Project Repository
+
+
+<!-- BUILD PROCESS -->
+## Build Process
+
+
+<!-- DEPLOYMENT -->
+## Deployment
+
+
+<!-- LAUNCHING -->
+## Launching
+
+
+<!-- TESTING OF FUNCTIONS -->
+## Testing of Functions
+
+
+<!-- FOOBAR -->
+## Foobar
