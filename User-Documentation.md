@@ -20,6 +20,8 @@
 <!-- INTRODUCTION -->
 ## Introduction
 
+This document should help the user on how to use the Quick Check Software and help him to understand how to access and apply this web application.
+
 <!-- USER GUIDE -->
 ## User Guide
 
