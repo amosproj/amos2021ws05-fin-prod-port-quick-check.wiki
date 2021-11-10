@@ -1,10 +1,4 @@
 Welcome to the Financial Portfolio Quick Check repository. This repository contains the source code and the documentation of the Quick Check project. The student team is to develop a software which is helping consultants by evaluating financial products in terms of complexity and by other economical factors. This project is created in cooperation with the [BearingPoint GmbH](https://www.bearingpoint.com/en/).
-
-This is the place where we put documentation of our software and our project. You can also link README pages or other Documents in the Github Repository.
-
-For an example of how this wiki could look like, see the [VSCode wiki]( https://github.com/microsoft/vscode/wiki/).
-
-
 ***
 > How do i create a new wiki page? 
 
