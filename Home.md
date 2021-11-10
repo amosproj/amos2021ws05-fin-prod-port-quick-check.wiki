@@ -6,5 +6,5 @@ Welcome to the Financial Portfolio Quick Check wiki. This repository contains th
 <li><a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/README.md">Read me </a></li>
 <li><a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/User-Documentation">User Documentation</a></li>
 <li><a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/Build-Deployment-Documentation/_edit">Build/Deployment Documentation</a></li>
-<li><a href="">Technical Documentation</a></li>
+<li><a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/Technical-Documentation">Technical Documentation</a></li>
 </ol>
