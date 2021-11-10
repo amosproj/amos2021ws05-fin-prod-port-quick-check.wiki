@@ -1,1 +1,0 @@
-Put/Link stuff concerning the software architecture (e.g. diagrams) here.
