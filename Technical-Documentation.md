@@ -3,7 +3,12 @@
   <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
   <ol>
     <li>
-        <a href="#about-the-project">About The Project</a>
+        <a href="#introduction">Introduction</a>
+      <ul>
+        <li><a href="#motivation">Motivation</a></li>
+        <li><a href="#task">Task</a></li>
+        <li><a href="#glossary">Glossary</a></li>
+      </ul>
     </li>
     <li>
       <a href="#getting-started">Getting Started</a>
