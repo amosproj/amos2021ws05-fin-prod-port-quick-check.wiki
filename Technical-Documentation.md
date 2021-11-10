@@ -11,10 +11,12 @@
       </ul>
     </li>
     <li>
-      <a href="#getting-started">Getting Started</a>
+      <a href="#software architecture">Software Architecture</a>
       <ul>
-        <li><a href="#prerequisites">Prerequisites</a></li>
-        <li><a href="#installation">Installation</a></li>
+        <li><a href="#foo">Foo</a></li>
+        <li><a href="#bar">Bar</a></li>
+        <li><a href="#OverviewOfFunctionalityAndAPI">Overview of Functionality and API</a></li>
+        <li><a href="#diagrams">Diagrams</a></li>
       </ul>
     </li>
     <li><a href="#usage">Usage</a></li>
