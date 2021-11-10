@@ -11,18 +11,18 @@
       </ul>
     </li>
     <li>
-      <a href="#software architecture">Software Architecture</a>
+      <a href="#software-architecture">Software Architecture</a>
       <ul>
         <li><a href="#foo">Foo</a></li>
         <li><a href="#bar">Bar</a></li>
-        <li><a href="#OverviewOfFunctionalityAndAPI">Overview of Functionality and API</a></li>
+        <li><a href="#Overview-Of-Functionality-And-API">Overview of Functionality and API</a></li>
         <li><a href="#diagrams">Diagrams</a></li>
       </ul>
     </li>
     <li>
-      <a href="#technologyOverview">Technology Overview</a>
+      <a href="#technology-Overview">Technology Overview</a>
       <ul>
-        <li><a href="#technologyStack">Technology Stack</a></li>
+        <li><a href="#technology-Stack">Technology Stack</a></li>
        </ul>
     </li>
   </ol>
@@ -36,3 +36,23 @@
 ### Task
 
 ### Glossary
+
+---
+
+<!-- SOFTWARE ARCHITECTURE -->
+## Software Architecture
+
+### Foo
+
+### Bar
+
+### Overview of Functionality and API
+
+### Diagrams
+
+---
+
+<!-- TECHNOLOGY OVERVIEW -->
+## Technology Overview
+
+### Technology Stack
