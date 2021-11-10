@@ -19,9 +19,11 @@
         <li><a href="#diagrams">Diagrams</a></li>
       </ul>
     </li>
-    <li><a href="#technologyOverview">Technology Overview</a></li>
+    <li>
+      <a href="#technologyOverview">Technology Overview</a>
       <ul>
-        <li><a href="#foo">Foo</a></li>
-       <ul>
+        <li><a href="#technologyStack">Technology Stack</a></li>
+       </ul>
+    </li>
   </ol>
 </details>
