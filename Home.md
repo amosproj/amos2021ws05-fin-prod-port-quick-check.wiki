@@ -6,7 +6,7 @@ Welcome to the Financial Portfolio Quick Check wiki. This repository contains th
 2. Add the link to your page in the sidebar like this: [page title](Link to page)
 
 <ol>
-<li><a href="https://github.com/amosproj/amos-ss2021-3d-viewer/blob/main/README.md">Read me </a></li>
+<li><a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/README.md">Read me </a></li>
 <li><a href="https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/User-Documentation">User Documentation</a></li>
 <li><a href="https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Build--deploy-Documentation">Build/Deployment Documentation</a></li>
 <li><a href="https://github.com/amosproj/amos-ss2021-3d-viewer/wiki/Technical-Documentation">Technical Documentation</a></li>
