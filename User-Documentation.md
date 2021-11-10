@@ -17,5 +17,8 @@
   </ol>
 </details>
 
-<!-- FOO -->
-## foo
+<!-- INTRODUCTION -->
+## Introduction
+
+<!-- USER GUIDE -->
+## User Guide
