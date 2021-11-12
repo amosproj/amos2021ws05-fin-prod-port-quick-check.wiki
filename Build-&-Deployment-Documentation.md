@@ -39,9 +39,10 @@ that we are working on and to be able to develop across different environments.
 1. Open terminal and ```cd``` in root directory
 2. Run command ```docker compose up```
 
-By executing the last command, docker will create two containers.
-* Container "database" is based on an image of a mysql:8 database
-* Container "service" is based on an image of openjdk:11, which is running the service
+By executing the last command, docker will create the following containers.
+* Container "database" is based on an image of a mysql:8 
+* Container "service" is based on an image of openjdk:11
+* Container "webserver" is based on an image of nginx
 
 ### Extending the service
 To be able to deploy your changes to the service you need to fire a build command within your IDE.
