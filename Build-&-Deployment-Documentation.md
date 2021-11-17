@@ -20,12 +20,12 @@
 <!-- PROJECT REPOSITORY -->
 ## Project Repository
 
-### Repository '''service'''
+### Repository ```service```
 * Controllers: handle http requests / responses 
 * DTO (Data Transfer Objects): received from and send back to client, help us to create client specific views 
 * DB:
-** Entities: represent a table in the db 
-** Repositories: interface to communicate with db
+* > Entities: represent a table in the db 
+* > Repositories: interface to communicate with db
 * Services: Orchestra data transfer between Client and DB, Whatever needs to happen, happens in one of the services
 
 
