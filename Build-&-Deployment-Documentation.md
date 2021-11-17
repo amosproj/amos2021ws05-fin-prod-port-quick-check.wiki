@@ -18,44 +18,15 @@
 
 
 <!-- PROJECT REPOSITORY -->
-.. code::
-.
-|-- ContentStore
-|   |-- de-DE
-|   |   |-- art.mshc
-|   |   |-- artnoloc.mshc
-|   |   |-- clientserver.mshc
-|   |   |-- noarm.mshc
-|   |   |-- resources.mshc
-|   |   `-- windowsclient.mshc
-|   `-- en-US
-|       |-- art.mshc
-|       |-- artnoloc.mshc
-|       |-- clientserver.mshc
-|       |-- noarm.mshc
-|       |-- resources.mshc
-|       `-- windowsclient.mshc
-`-- IndexStore
-    |-- de-DE
-    |   |-- art.mshi
-    |   |-- artnoloc.mshi
-    |   |-- clientserver.mshi
-    |   |-- noarm.mshi
-    |   |-- resources.mshi
-    |   `-- windowsclient.mshi
-    `-- en-US
-        |-- art.mshi
-        |-- artnoloc.mshi
-        |-- clientserver.mshi
-        |-- noarm.mshi
-        |-- resources.mshi
-        `-- windowsclient.mshi
+
+
+
 <!-- BUILD PROCESS -->
 ## Build Process
 
 
 <!-- DEPLOYMENT -->
-## Deployment
+## Deployment for Development
 ### Prerequisites
 Docker is used to isolate each service (i.e. mysql database, springboot application)
 that we are working on and to be able to develop across different environments.
@@ -81,15 +52,16 @@ To fire a build command in Intellij press ```command``` + ```F9``` on Mac or fro
 The build command causes the springboot to restart within the container and apply your changes.
 
 
+### Testing Backend
+
+1. Launch development container
+2. Run command ```docker exec -it service bash```
+3. Run command ```cd app```
+4. Run command ```mvn test``` to run all tests
 
 
-<!-- LAUNCHING -->
-## Launching
 
 
-<!-- TESTING OF FUNCTIONS -->
-## Testing of Functions
 
 
-<!-- FOOBAR -->
-## Foobar
+
