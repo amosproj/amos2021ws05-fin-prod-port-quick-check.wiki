@@ -24,9 +24,9 @@
 * Controllers: handle http requests and responses 
 * DTOs (Data Transfer Objects): received from and send back to client, help us to create client specific views 
 * DB:
-    - Entities: represent a table in the db 
-    - Repositories: interface to communicate with db
-* Services: Orchestra data transfer between Client and DB, Whatever needs to happen, happens in one of the services
+    - Entities: represent a table in the DB 
+    - Repositories: interface to communicate with DB
+* Services: Orchestra data transfer between client and DB, Whatever needs to happen, happens in one of the services
 
 
 
