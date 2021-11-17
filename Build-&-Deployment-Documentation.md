@@ -66,9 +66,9 @@ The build command causes springboot to restart within the container and apply yo
 1. [Launch development container](#launchDevelopmentContainer)
 2. Open another tab in your terminal 
 3. Run the following commands
-    - command 1: ```docker exec -it service bash```
-    - command 2: ```cd app```
-    - command 3: ```mvn test``` to run all tests
+    1. command 1: ```docker exec -it service bash```
+    2. command 2: ```cd app```
+    3. command 3: ```mvn test``` to run all tests
 
 
 
