@@ -20,6 +20,15 @@
 <!-- PROJECT REPOSITORY -->
 ## Project Repository
 
+### Repository '''service'''
+* Controllers: handle http requests / responses 
+* DTO (Data Transfer Objects): received from and send back to client, help us to create client specific views 
+* DB:
+** Entities: represent a table in the db 
+** Repositories: interface to communicate with db
+* Services: Orchestra data transfer between Client and DB, Whatever needs to happen, happens in one of the services
+
+
 
 <!-- BUILD PROCESS -->
 ## Build Process
@@ -49,7 +58,7 @@ To be able to deploy your changes to the service you need to fire a build comman
 
 To fire a build command in Intellij press ```command``` + ```F9``` on Mac or from ```Menu Build``` --> ```Build Project```
 
-The build command causes the springboot to restart within the container and apply your changes.
+The build command causes springboot to restart within the container and apply your changes.
 
 
 ### Testing Backend
