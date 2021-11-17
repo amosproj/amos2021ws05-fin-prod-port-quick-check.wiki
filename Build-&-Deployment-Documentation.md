@@ -43,7 +43,7 @@ that we are working on and to be able to develop across different environments.
 1. [Install Docker](https://docs.docker.com/get-docker/)
 2. Start Docker on your machine
 
-### Launch development container
+### Launch development container <a id="launchDevelopmentContainer"></a>
 
 1. Open terminal and ```cd``` in root directory
 2. Run command ```docker compose up```
@@ -63,10 +63,12 @@ The build command causes springboot to restart within the container and apply yo
 
 ### Testing Backend
 
-1. Launch development container
-2. Run command ```docker exec -it service bash```
-3. Run command ```cd app```
-4. Run command ```mvn test``` to run all tests
+1. [Launch development container](#launchDevelopmentContainer)
+2. Open another tab in your terminal 
+3. Run the following commands
+    - command 1: ```docker exec -it service bash```
+    - command 2: ```cd app```
+    - command 3: ```mvn test``` to run all tests
 
 
 
