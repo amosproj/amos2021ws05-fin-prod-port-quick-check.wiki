@@ -26,7 +26,7 @@
 * DB:
     - Entities: represent a table in the DB 
     - Repositories: interface to communicate with DB
-* Services: Orchestra data transfer between client and DB, Whatever needs to happen, happens in one of the services
+* Services: orchestra data transfer between client and DB (whatever needs to happen, happens in one of the services)
 
 
 
