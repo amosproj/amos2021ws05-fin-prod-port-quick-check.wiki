@@ -1,6 +1,10 @@
 <!-- INTRODUCTION -->
 ## Introduction
 
+TODO: Introduction Schreiben
+
+TODO: eventuell in Frontend, Backend unterteilen? 
+
 
 <!-- PROJECT REPOSITORY -->
 ## Project Repository
