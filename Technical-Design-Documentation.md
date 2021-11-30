@@ -49,9 +49,9 @@ Automatisierung durch CI/CD?
 
 ### Software Architecture Diagrams
 
-#### ssssss
+#### Runtime Components
 
-TODO: Hier rein oder oben?
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Runtime%20Components.PNG)
 
 ### Technology Stack 
 
