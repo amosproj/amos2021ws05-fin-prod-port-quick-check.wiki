@@ -31,7 +31,7 @@ To meet the objectives mentioned above, we will maintain a helpful and friendly 
 <!-- USER DOCUMENTATION -->
 ## User Documentation
 
-<p> In the <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/User-Documentation">User Documentation</a> you will find information about how to use the application. <br>
+<p> In the <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/User-Documentation">User Documentation</a> you will find information about how to use the application and what features are implemented. <br>
 
 <!-- BUILD & DEPLOYMENT DOCUMENTATION -->
 ## Build & Deployment Documentation
