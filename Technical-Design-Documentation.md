@@ -1,6 +1,6 @@
 # Technical Design Documentation 
 
--TODO: Architecture Übersicht als Bild
+This technical design documentation provides information on the architectural design decisions of the product. It will illustrate the components of the system and their relation with each other. Users of the software will gain an understanding of how the product works as well as understand the front- and backend architecture decisions.
 
 <!-- SOFTWARE ARCHITECTURE -->
 ## Software Architecture
@@ -53,8 +53,31 @@ TODO: Hier rein oder oben?
 
 ### Technology Stack 
 
-TODO: Überlegen ob es hier rein kommt oder oben mit integriert wird
+In the following list you can see the projects underlying technology stack. It is a combination of the technologies, which we have used to build and run the application. To be more accurate it displays our used programming languages, front- and backend frameworks, software applications and our database decision.
+
+1. **Programming Languages**
+* _Java (Backend)_:
+* _JavaScript (Frontend)_: 
+* _HTML (Frontend)_: 
+* _CSS (Frontend)_: 
+
+2. **Frameworks**
+* _React (Frontend)_:
+* _Spring Boot (Backend)_:
 
 
-### Overview of Functionality and API
-TODO: Überflüssig? 
+3. **Version Control Software**
+* _Git_:
+* _GitHub_: 
+
+4. **Database System**
+* _HyperSQL_:
+
+5. **CI/CD-Tools**
+* _GitHub Actions_:
+
+6. **Other development tools**
+* _Docker Engine_:
+* _Docker CLI_: 
+ 
+
