@@ -13,7 +13,7 @@
 
 <h4>Backend</h4>
 
-<p>The Backend is built in a Microservice Architecture style with Spring Boot, which are listed in the following: 
+<p>The Backend is built in a Microservice Architecture style with Spring Boot, which are listed as follows:
 <ul>
 <li>ProductArea Service (Handles the product areas. You can get listed all the product areas or create new product areas here) </li>
 <li>ProductRating Service (Handles the ratings for products. You can create product ratings, update product ratings or find the rating for a specific product here.)</li>
