@@ -46,6 +46,7 @@ TODO: Einzelne Views hinzufügen
 
 - Create Product 
 - Delete Product 
+- Add Product 
 
 ----------------
 <!-- BEWERTUNGSNAVIGATOR -->
