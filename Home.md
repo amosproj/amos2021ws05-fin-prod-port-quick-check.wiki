@@ -36,7 +36,7 @@ To meet the objectives mentioned above, we will maintain a helpful and friendly 
 <!-- BUILD & DEPLOYMENT DOCUMENTATION -->
 ## Build & Deployment Documentation
 
-<p> The <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/Build-&-Deployment-Documentation">Build & Deployment Documentation</a> will help you to how to build & deploy the frontend and backend.
+<p> The <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/Build-&-Deployment-Documentation">Build & Deployment Documentation</a> will help you how to build & deploy the frontend and backend.
 
 <ul>
 <li>
