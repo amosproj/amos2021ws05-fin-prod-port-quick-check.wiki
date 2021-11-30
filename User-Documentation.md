@@ -51,28 +51,28 @@ TODO: Einzelne Views hinzufügen
 <!-- BEWERTUNGSNAVIGATOR -->
 ## Bewertungsnavigator
 
-BLABLA
+
 
 
 ----------------
 <!-- ECONOMIC EVALUATION -->
 ## Economic Evaluation
 
-BLABLA
+
+
 
 
 ----------------
 <!-- COMPLEXITY EVALUATION -->
 ## Complexity Evaluation
 
-BLABLA
+
 
 
 ----------------
 <!-- RESULTS -->
 ## Results
 
-BLABLA
 
 
 ----------------
