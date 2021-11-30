@@ -51,7 +51,7 @@ Automatisierung durch CI/CD?
 
 #### Runtime Components
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Runtime%20Components.PNG)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Runtime%20Components%20New.PNG)
 
 ### Technology Stack 
 
