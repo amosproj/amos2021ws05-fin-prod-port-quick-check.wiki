@@ -1,18 +1,3 @@
-<!-- TABLE OF CONTENTS -->
-<details open="open">
-  <summary><h2 style="display: inline-block">Table of Contents</h2></summary>
-  <ol>
-    <li><a href="#introduction">Introduction</a></li>
-    <li><a href="#project-repository">Project Repository</a></li>
-    <li><a href="#build-process">Build Process</a></li>
-    <li><a href="#deployment">Deployment</a></li>
-    <li><a href="#launching">Launching</a></li>
-    <li><a href="#testing-of-functions">Testing of Functions</a></li>
-    <li><a href="#foobar">Foobar</a></li>
-  </ol>
-</details>
-
-
 <!-- INTRODUCTION -->
 ## Introduction
 
@@ -27,8 +12,6 @@
     - Entities: represent a table in the DB 
     - Repositories: interface to communicate with DB
 * Services: orchestra data transfer between client and DB (whatever needs to happen, happens in one of the services)
-
-
 
 <!-- BUILD PROCESS -->
 ## Build Process
@@ -72,10 +55,3 @@ The build command causes springboot to restart within the container and apply yo
         1. ```mvn test``` to run all tests
         2. ```mvn test -Dtest=classname``` to run all tests within classname
         3. ```mvn test -Dtest=classname#method``` to run a single method within classname
-
-
-
-
-
-
-
