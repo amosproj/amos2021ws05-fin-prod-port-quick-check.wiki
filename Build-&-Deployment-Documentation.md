@@ -1,7 +1,10 @@
 <!-- INTRODUCTION -->
 ## Introduction
 
-TODO: Introduction Schreiben
+
+This page contains a guide on how to build and deploy the Quick Check software.
+
+TODO: Introduction ausführen
 
 TODO: eventuell in Frontend, Backend unterteilen? 
 
