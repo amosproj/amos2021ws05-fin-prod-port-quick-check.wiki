@@ -14,7 +14,6 @@ TODO: Einzelne Views hinzufügen
 <li><a href="#project-selection">Project Selection</a></li>
 <li><a href="#product-area-selection">Product Area Selection</a></li>
 <li><a href="#product-overview">Product Overview</a></li>
-<li><a href="#bewertungsnavigator">Bewertungsnavigator</a></li>
 <li><a href="#economic-evaluation">Economic Evaluation</a></li>
 <li><a href="#complexity-evaluation">Complexity Evaluation</a></li>
 <li><a href="#results---ivpointslayer">Results</a></li>
@@ -44,15 +43,8 @@ TODO: Einzelne Views hinzufügen
 <!-- PRODUCT OVERVIEW -->
 ## Product Overview
 
-- Create Product 
 - Delete Product 
 - Add Product 
-
-----------------
-<!-- BEWERTUNGSNAVIGATOR -->
-## Bewertungsnavigator
-
-
 
 
 ----------------
