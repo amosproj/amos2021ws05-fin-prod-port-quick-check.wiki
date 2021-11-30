@@ -11,8 +11,8 @@ TODO: Einzelne Views hinzufügen
 <p>In the following table you can find the different views & functionalities of our software:</p>
 <ul>
 <li><a href="#login-screen">Login Screen</a></li>
-<li><a href="#project-selection">Project Selection</a></li>
-<li><a href="#product-area-selection">Product Area Selection</a></li>
+<li><a href="#project-overview">Project Overview</a></li>
+<li><a href="#manage-project">Manage Project</a></li>
 <li><a href="#product-overview">Product Overview</a></li>
 <li><a href="#economic-evaluation">Economic Evaluation</a></li>
 <li><a href="#complexity-evaluation">Complexity Evaluation</a></li>
@@ -27,24 +27,31 @@ TODO: Einzelne Views hinzufügen
 - Forgot Password
 
 ----------------
-<!-- PROJECT SELECTION -->
-## Project Selection
+<!-- PROJECT OVERVIEW -->
+## Project Overview
 
-- Create Project
+- Add Project
+- Delete Project
 - Update Project 
 
 ----------------
-<!-- PRODUCT AREA SELECTION -->
-## Product Area Selection
+<!-- MANAGE PROJECT -->
+## Manage Project
 
-- Create Product Area
+- Change Project Name 
+- Add Members
+- Delete Members
+- Change Roles 
+- Add Product Area
+- Delete Product Area
+
 
 ----------------
 <!-- PRODUCT OVERVIEW -->
 ## Product Overview
 
-- Delete Product 
-- Add Product 
+- Delete Product
+- Add Product
 
 
 ----------------
