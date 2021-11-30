@@ -27,3 +27,8 @@ Published under the <a href="#license">MIT license</a>, the aim is to make it ac
 <p> Our project mission is to provide a web application which allows structured data entry for financial products, comparison and evaluation among products and product variants as well as with source documents annotated visualization. <br>
 The core feature of the software is a calculation of benchmarks regarding complexity combined with annotated result charts.
 To meet the objectives mentioned above, we will maintain a helpful and friendly team atmosphere. </p>
+
+<!-- USER DOCUMENTATION -->
+## User Documentation
+
+<p> In the <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/User-Documentation">User Documentation</a> you will find information about how to use the application. <br>
