@@ -32,3 +32,20 @@ To meet the objectives mentioned above, we will maintain a helpful and friendly 
 ## User Documentation
 
 <p> In the <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/User-Documentation">User Documentation</a> you will find information about how to use the application. <br>
+
+<!-- BUILD & DEPLOYMENT DOCUMENTATION -->
+## Build & Deployment Documentation
+
+<p> The <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/Build-&-Deployment-Documentation">Build & Deployment Documentation</a> will help you to how to build & deploy the frontend and backend.
+
+<ul>
+<li>
+<a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/README.md">Backend Instructions in README.md</a></li>
+<li>
+<a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/README.md">Frontend Instructions in README.md</a></li>
+</ul>
+
+<!-- TECHNICAL DESIGN DOCUMENTATION -->
+## Technical Design Documentation
+
+<p> Please see the <a href="https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/wiki/Technical-Design-Documentation">Technical Design Documentation</a> to get an understanding of the systems underlying architecture.
