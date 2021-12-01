@@ -58,18 +58,19 @@ Automatisierung durch CI/CD?
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
 
+### Technology Stack
 
 In the following list you can see the projects underlying technology stack. It is a combination of the technologies, which we have used to build and run the application. To be more accurate it displays our used programming languages, front- and backend frameworks, software applications and our database decision.
 
 1. **Programming Languages**
-* _Java (Backend)_:
-* _JavaScript (Frontend)_: 
-* _HTML (Frontend)_: 
-* _CSS (Frontend)_: 
+* _Java (Backend)_: Java is an object-oriented programming language which consists of a development tool for creating code and a runtime environment to run code.
+* _JavaScript (Frontend)_: JavaScript is a scripting & just-in-time compiled programming language for web pages. It supports object orientation and is imperativ.
+* _HTML (Frontend)_: HTML is a markup language for documents which can be displayed on web pages. It is used for structuring web pages and the content on the web page. 
+* _CSS (Frontend)_: CSS is a style language which describes the presentation of a web site written in HTML. 
 
 2. **Frameworks**
-* _React (Frontend)_:
-* _Spring Boot (Backend)_:
+* _React (Frontend)_: Is an open-source frontend framework that is based on JavaScript. 
+* _Spring Boot (Backend)_: Spring Boot is an open-source java framework used for a microservice architecture. 
 
 
 3. **Version Control Software**
