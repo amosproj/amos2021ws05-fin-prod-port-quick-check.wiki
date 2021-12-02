@@ -74,17 +74,17 @@ In the following list you can see the projects underlying technology stack. It i
 
 
 3. **Version Control Software**
-* _Git_:
-* _GitHub_: 
+* _Git_: Git is a distributed version control system with the aim to help our group to develop the software together.
+* _GitHub_: GitHub is the place where our repository lays. It is a provider for hosting software development and version control using Git.
 
 4. **Database System**
-* _HyperSQL_:
+* _HyperSQL_: Is a relational database system written in Java. 
 
 5. **CI/CD-Tools**
-* _GitHub Actions_:
+* _GitHub Actions_: Is a continuous integration and continuous delivery platform, which automates building, testing and the development. 
 
 6. **Other development tools**
-* _Docker Engine_:
-* _Docker CLI_: 
+* _Docker Engine_: Docker is for isolation of an application using containers. 
+* _Docker CLI_: It is the Command Line Interace using Docker. 
  
 
