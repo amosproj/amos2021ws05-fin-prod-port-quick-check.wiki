@@ -40,14 +40,16 @@ Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine
 <h4>Backend</h4>
 
 <p>The Backend is built in a Microservice Architecture style with Spring Boot, which are listed as follows:
-<ul>
-<li>ProductArea Service (Handles the product areas. You can get listed all the product areas or create new product areas here) </li>
-<li>ProductRating Service (Handles the ratings for products. You can create product ratings, update product ratings or find the rating for a specific product here.)</li>
-<li>Product Service (Handles the products. You can for example create & delete products or update & find products by the ID here. )</li>
-<li>Project Service (Handles the projects. You can create projects, find & update projects or get shown all projects here. )</li>
-<li>Rating Service (Handles the ratings. You can get all ratings here or get a rating for a specific rating area.)</li>
-<li>User Service (Handles the user management, like create or delete a user, finding a user or update the users email address and password)</li>
-</ul>
+
+| Service  | Description |
+| ------------- | ------------- |
+| ProductArea Service | Handles the product areas. You can get listed all the product areas or create new product areas here |
+| ProductRating Service | Handles the ratings for products. You can create product ratings, update product ratings or find the rating for a specific product here.
+| Product Service | Handles the products. You can for example create & delete products or update & find products by the ID here.
+| Project Service | Handles the projects. You can create projects, find & update projects or get shown all projects here. 
+| Rating Service | Handles the ratings. You can get all ratings here or get a rating for a specific rating area.
+| User Service | Handles the user management, like create or delete a user, finding a user or update the users email address and password
+
 
 </p>
 
