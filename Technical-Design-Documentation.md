@@ -5,11 +5,11 @@ This technical design documentation provides information on the architectural de
 <!-- SOFTWARE ARCHITECTURE -->
 ## Software Architecture
 
-### Overview
+## Overview
 
 -TODO: Introduction Text for our Software Architecture
 
-### Terminology 
+## Terminology 
 Here you can find some terms that are used in this documentation.
 | Term  | Definition |
 | ------------- | ------------- |
@@ -35,7 +35,22 @@ User  | A User is ther overall class for Consultant, Admin and Project Manager
 User Story  | A user story is a describtion of a software functionality
 Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine the economical complexity of Produkt or a Produktvariante; This value is displayed in the inner piechart ring
 
-### Architecture & Design Principles
+## Architecture & Design Principles
+
+### Software Architecture Diagrams
+
+#### Runtime Components
+
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Runtime%20Components%20New.PNG)
+
+
+#### UML Diagram of Code Components
+
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
+
+#### Data Model
+Description of the database schema and why was it choosen 
+
 
 <h4>Backend</h4>
 
@@ -75,19 +90,6 @@ Unit Tests (J-Unit)
 Integration Tests
 Automatisierung durch CI/CD?
 
-### Software Architecture Diagrams
-
-#### Runtime Components
-
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Runtime%20Components%20New.PNG)
-
-
-#### UML Diagram of Code Components
-
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
-
-#### Data Model
-Description of the database schema and why was it choosen 
 
 ### Technology Stack
 
