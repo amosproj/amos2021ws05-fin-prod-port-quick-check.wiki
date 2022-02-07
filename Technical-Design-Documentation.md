@@ -9,6 +9,32 @@ This technical design documentation provides information on the architectural de
 
 -TODO: Introduction Text for our Software Architecture
 
+### Terminology 
+Here you can find some terms that are used in this documentation.
+| Term  | Definition |
+| ------------- | ------------- |
+| Admin  | The admin can create/delete users and assign roles  |
+| Consultant  | The consultant is the main user of the software, which can conduct analysis, enter ratings and print charts.
+Epic  | An Epic describes several issues which are grouped as one topic
+Evaluation view  | An Epic describes several issues which are grouped as one topic
+Issue  | An issue can describe user stories, bugs, tasks or other types of issues.
+Komplexitätskriterium/-treiber  | Is a class of questions with the same topic
+Kundenschlüssel  | The customerID 
+Marge  | The margin whichs displays the y-axis in the in the pie chart
+Piechart (äußerer Ring)  |  The customer complexity, for each Produkt three fields for the percentage of hoch, mittel & gering complex customer is given.
+Piechart (innerer Ring)  | The distribution of Bewertungen of Produktvarianten for one Produkt.
+Piechart (Größe)  | The volume of the piechart displays the criteria "credit volume" in the economical evaluation
+Produktbereiche  | Every product area has to sub areas (private and corporate) & and there are 1 to n products for each product area
+Produktschlüssel  | The productID
+Produkt  | Every product has one to n product variants, which are divided in product areas. 
+Produktvariante  | One or many Produktvarianten are forming the Produkt; The Produkt is a Produktvariante of itself; Exp: Sofortdispo, Dispo Fix & Dispo Variabel
+Rating  | Hoch, Mittel & gering (with colours: red, yellow & green); is set by a consultant
+Result view  | The webpage with the charts
+Projekt  | A Projekt has one or many Produkte; Each Projekt has 1-n Produktbereiche
+User  | A User is ther overall class for Consultant, Admin and Project Manager
+User Story  | A user story is a describtion of a software functionality
+Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine the economical complexity of Produkt or a Produktvariante; This value is displayed in the inner piechart ring
+
 ### Architecture & Design Principles
 
 <h4>Backend</h4>
@@ -57,6 +83,9 @@ Automatisierung durch CI/CD?
 #### UML Diagram of Code Components
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
+
+#### Data Model
+Description of the database schema and why was it choosen 
 
 ### Technology Stack
 
