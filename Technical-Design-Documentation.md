@@ -51,6 +51,9 @@ Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine
 #### Data Model
 Description of the database schema and why was it choosen 
 
+### Implementation
+
+TODO: Auf die genaue Implementation eingehen
 
 <h4>Backend</h4>
 
@@ -67,10 +70,6 @@ Description of the database schema and why was it choosen
 
 
 </p>
-
-<h4>Implementation</h4>
-
-TODO: Auf die genaue Implementation eingehen
 
 <h4>Frontend</h4>
 
