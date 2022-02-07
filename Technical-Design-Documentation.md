@@ -41,7 +41,7 @@ Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine
 
 #### Runtime Components
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Runtime%20Components%20New.PNG)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/runtime-components.png)
 
 
 #### UML Diagram of Code Components
