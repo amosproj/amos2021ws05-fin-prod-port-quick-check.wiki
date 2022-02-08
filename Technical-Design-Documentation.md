@@ -53,6 +53,7 @@ The micro-service architecture and fully containerization of each service improv
 
 #### Data Model
 Description of the database schema and why was it choosen 
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
 
 ### Implementation
 
