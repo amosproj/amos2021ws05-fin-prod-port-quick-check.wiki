@@ -101,6 +101,7 @@ TODO: Einzelne Views hinzufügen
 ## Results
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ResultsPage.png)
-<strong><em>Fig. 10: Result Page</em></strong></p>
+<strong><em>Fig. 9: Overview Economic and Complexity Evaluation</em></strong></p>
+
 ----------------
 
