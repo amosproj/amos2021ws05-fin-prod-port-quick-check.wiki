@@ -23,7 +23,7 @@ TODO: Einzelne Views hinzufügen
 <!-- LOGIN SCREEN -->
 ## Login Screen
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Login%20Screen.jpeg)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Login.png)
 
 
 - Login with Email and Password
