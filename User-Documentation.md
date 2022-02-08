@@ -77,10 +77,22 @@ TODO: Einzelne Views hinzufügen
 <!-- COMPLEXITY EVALUATION -->
 ## Complexity Evaluation
 
-
-
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/complexity.png)
 
 ----------------
+
+<!-- OVERVIEW ECONOMIC & COMPLEXITY EVALUATION -->
+## Overview Economic & Complexity Evaluation
+
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/%C3%9Cbersicht%20Complexity%20und%20Economic.png)
+
+----------------
+
+
+
+
+
+
 <!-- RESULTS -->
 ## Results
 
