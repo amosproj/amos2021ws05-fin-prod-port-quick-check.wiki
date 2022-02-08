@@ -43,6 +43,9 @@ Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/runtime-components.png)
 
+The runtime components of the software consists of a frontend, backend and the database service. These three components are fully containerized with docker. The communication between front- and backend takes place over a REST API, which definition can be found below. In the current version of the software the backend communicates directly with database via a spring libary. The backend is written in java and has and in REST API is integrated in this service through spring boot. The fronted is based on Javascript and React. 
+
+The micro-service architecture and fully containerization of each service improves the reliability and maintainability. So it es possible to restart and malfunctioning service, change the database on the fly or even deploy more units of service the deal with high demand of a service. Further, the REST API which relies on well know and widely used interfaces and protocols is an ideal foundation of this web service.  
 
 #### UML Diagram of Code Components
 
