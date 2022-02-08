@@ -3,8 +3,6 @@
 
 This document should help the user on how to use the Quick Check Software and help to understand how to access and apply this web application. 
 
-TODO: Einzelne Views hinzufügen 
-
 <!-- USER GUIDE -->
 # User Guide
 
@@ -38,7 +36,9 @@ In Fig. 1 you can see the _login page_, where you can log into the software by i
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/lighteMode_ProjectOverview.png)
 <strong><em>Fig. 3: Project Overview (Light Mode)</em></strong></p>
 
-When you have logged into the software, you are welcomed by the _project overview_, which you can see in Fig. 2 and Fig. 3. In this view you have an overview of your existing projects, which you can access by clicking "open" and change project information like the name or members for instance. You also have the possibilty to create new projects by clicking on the "new project" button.
+
+<p> When you have logged into the software, you are welcomed by the _project overview_, which you can see in Fig. 2 and Fig. 3. In this view you have an overview of your existing projects, which you can access by clicking "open" and change project information like the name or members for instance. You also have the possibilty to create new projects by clicking on the "new project" button. </p>  
+
 
 ----------------
 <!-- MANAGE PROJECT -->
