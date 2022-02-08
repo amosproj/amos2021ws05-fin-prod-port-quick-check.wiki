@@ -33,7 +33,8 @@ TODO: Einzelne Views hinzufügen
 <!-- PROJECT OVERVIEW -->
 ## Project Overview
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Project%20Overview.jpeg)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProjectOverview.png)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/lighteMode_ProjectOverview.png)
 
 - Add Project
 - Delete Project
@@ -43,7 +44,7 @@ TODO: Einzelne Views hinzufügen
 <!-- MANAGE PROJECT -->
 ## Manage Project
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Manage%20Project%20Screen.jpeg)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ManageProject.png)
 
 - Change Project Name 
 - Add Members
@@ -57,7 +58,7 @@ TODO: Einzelne Views hinzufügen
 <!-- PRODUCT OVERVIEW -->
 ## Product Overview
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Product%20Overview.jpeg)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProductOverview.png)
 
 - Delete Product
 - Add Product
@@ -68,7 +69,8 @@ TODO: Einzelne Views hinzufügen
 ## Economic Evaluation
 
 
-
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Economic%20Evaluation.png)
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Economic%20Evaluation%202.png)
 
 
 ----------------
@@ -82,7 +84,7 @@ TODO: Einzelne Views hinzufügen
 <!-- RESULTS -->
 ## Results
 
-
+![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ResultsPage.png)
 
 ----------------
 
