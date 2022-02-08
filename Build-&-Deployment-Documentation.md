@@ -62,3 +62,12 @@ The build command causes springboot to restart within the container and apply yo
         1. ```mvn test``` to run all tests
         2. ```mvn test -Dtest=classname``` to run all tests within classname
         3. ```mvn test -Dtest=classname#method``` to run a single method within classname
+
+
+
+
+- Docker
+    - 3 Container (Backend, Frontend, Datenbank) 
+    - Deployment der einzelnen Container
+- CORS Config
+    - Beschreibung 
