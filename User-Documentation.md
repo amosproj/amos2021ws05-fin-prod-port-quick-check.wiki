@@ -16,7 +16,7 @@ TODO: Einzelne Views hinzufügen
 <li><a href="#product-overview">Product Overview</a></li>
 <li><a href="#economic-evaluation">Economic Evaluation</a></li>
 <li><a href="#complexity-evaluation">Complexity Evaluation</a></li>
-<li><a href="#results---ivpointslayer">Results</a></li>
+<li><a href="#results">Results</a></li>
 </ul>
 
 
