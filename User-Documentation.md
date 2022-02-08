@@ -27,9 +27,7 @@ TODO: Einzelne Views hinzufügen
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Login.png)
 <strong><em>Fig. 1: Login Page</em></strong></p>
 
-
-- Login with Email and Password
-- Forgot Password
+In Fig. 1 you can see the _login page_, where you can log into the software by inserting your email and password. 
 
 ----------------
 <!-- PROJECT OVERVIEW -->
@@ -40,9 +38,7 @@ TODO: Einzelne Views hinzufügen
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/lighteMode_ProjectOverview.png)
 <strong><em>Fig. 3: Project Overview (Light Mode)</em></strong></p>
 
-- Add Project
-- Delete Project
-- Update Project 
+When you have logged into the software, you are welcomed by the _project overview_, which you can see in Fig. 2 and Fig. 3. In this view you have an overview of your existing projects, which you can access by clicking "open" and change project information like the name or members for instance. You also have the possibilty to create new projects by clicking on the "new project" button.
 
 ----------------
 <!-- MANAGE PROJECT -->
