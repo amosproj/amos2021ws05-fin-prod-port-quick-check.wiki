@@ -1,7 +1,7 @@
 <!-- INTRODUCTION -->
 # Introduction
 
-This document should help the user on how to use the Quick Check Software and help him/her to understand how to access and apply this web application. 
+This document should help the user on how to use the Quick Check Software and help to understand how to access and apply this web application. 
 
 TODO: Einzelne Views hinzufügen 
 
