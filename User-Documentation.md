@@ -25,6 +25,7 @@ TODO: Einzelne Views hinzufügen
 ## Login Screen
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Login.png)
+<strong><em>Fig. 1: Login Page</em></strong></p>
 
 
 - Login with Email and Password
@@ -35,7 +36,9 @@ TODO: Einzelne Views hinzufügen
 ## Project Overview
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProjectOverview.png)
+<strong><em>Fig. 2: Project Overview (Dark Mode)</em></strong></p>
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/lighteMode_ProjectOverview.png)
+<strong><em>Fig. 3: Project Overview (Light Mode)</em></strong></p>
 
 - Add Project
 - Delete Project
@@ -46,6 +49,7 @@ TODO: Einzelne Views hinzufügen
 ## Manage Project
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ManageProject.png)
+<strong><em>Fig. 4: Manage Project Overview</em></strong></p>
 
 - Change Project Name 
 - Add Members
@@ -60,6 +64,7 @@ TODO: Einzelne Views hinzufügen
 ## Product Overview
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProductOverview.png)
+<strong><em>Fig. 5: Product Overview</em></strong></p>
 
 - Delete Product
 - Add Product
@@ -71,14 +76,16 @@ TODO: Einzelne Views hinzufügen
 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Economic%20Evaluation.png)
+<strong><em>Fig. 6: Economic Evaluation (1)</em></strong></p>
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Economic%20Evaluation%202.png)
-
+<strong><em>Fig. 7: Economic Evaluation (2)</em></strong></p>
 
 ----------------
 <!-- COMPLEXITY EVALUATION -->
 ## Complexity Evaluation
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/complexity.png)
+<strong><em>Fig. 8: Complexity Evaluation</em></strong></p>
 
 ----------------
 
@@ -86,6 +93,7 @@ TODO: Einzelne Views hinzufügen
 ## Overview Economic and Complexity Evaluation
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/%C3%9Cbersicht%20Complexity%20und%20Economic.png)
+<strong><em>Fig. 9: Overview Economic and Complexity Evaluation</em></strong></p>
 
 ----------------
 
@@ -93,6 +101,6 @@ TODO: Einzelne Views hinzufügen
 ## Results
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ResultsPage.png)
-
+<strong><em>Fig. 10: Result Page</em></strong></p>
 ----------------
 
