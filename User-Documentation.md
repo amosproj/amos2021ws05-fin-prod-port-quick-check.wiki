@@ -8,7 +8,7 @@ This document should help the user on how to use the Quick Check Software and he
 
 <p>In the following table you can find the different views & functionalities of our software:</p>
 <ul>
-<li><a href="#login-screen">Login Screen</a></li>
+<li><a href="#login-page">Login Page</a></li>
 <li><a href="#project-overview">Project Overview</a></li>
 <li><a href="#manage-project">Manage Project</a></li>
 <li><a href="#product-overview">Product Overview</a></li>
@@ -19,8 +19,8 @@ This document should help the user on how to use the Quick Check Software and he
 </ul>
 
 
-<!-- LOGIN SCREEN -->
-## Login Screen
+<!-- LOGIN PAGE -->
+## Login Page
 
 In Fig. 1 you can see the _login page_, where you can log into the software by inserting your email and password. 
 
