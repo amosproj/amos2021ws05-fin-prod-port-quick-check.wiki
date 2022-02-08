@@ -7,6 +7,8 @@
 
 This technical design documentation provides information on the architectural design decisions of the product. It will illustrate the components of the system and their relation with each other. Users of the software will gain an understanding of how the product works as well as understand the front- and backend architecture decisions.
 
+First the architecture and data model will be discussed and afterwards it will go more into detail about the implementation of certain components and which technology was used. 
+
 ## Terminology 
 Here you can find some terms that are used in this documentation.
 | Term  | Definition |
