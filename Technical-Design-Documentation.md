@@ -52,8 +52,17 @@ The micro-service architecture and fully containerization of each service improv
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
 
 #### Data Model
-Description of the database schema and why was it choosen 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
+
+In this chapter we will focus on the data model of the database. It's easy to see that the Entity classes and the structure of the database are alike since these classes are used to fill data into the database. 
+
+The main point of the database and this software in general are projects or for the database **project_entity**(s). Their **id** (the project id) is used as a foreign key for products (**product_entity**) or to assign users to a project (**project_user_entity**). The **project_entity** table starts empty is filled by the users of this program, probably consultants or admins.   
+
+As already mentioned before the **project_user_entity** table links entities from the **user_entity** table to a project. Therefore, this table is dynamic and grows with each project. In current state of this program the list of users is fixed and preloaded into the **user_entity** table, which also applies for the **product_area_entity table**
+
+In this software each project has products, which is represented as the **project_entity** and  **product_entity** relationship. A product can have Produktvarianten. A Produktvarianten behaves like a product with the exception that a Produktvariante can't have another Produktvariante. This relationship is represented over the foreign key **parent_product_id** in a product_entity entity which is a foreign key to already existing product id. 
+
+The **product_rating_entity** table links answers, comments and scores to rating from **ratings_entity** table and links both to a product. So changes on the answers would not affect a rating entity itself but product_rating entity.
 
 ### Implementation
 
