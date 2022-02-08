@@ -22,23 +22,21 @@ This document should help the user on how to use the Quick Check Software and he
 <!-- LOGIN SCREEN -->
 ## Login Screen
 
+In Fig. 1 you can see the _login page_, where you can log into the software by inserting your email and password. 
+
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Login.png)
 <strong><em>Fig. 1: Login Page</em></strong></p>
-
-In Fig. 1 you can see the _login page_, where you can log into the software by inserting your email and password. 
 
 ----------------
 <!-- PROJECT OVERVIEW -->
 ## Project Overview
 
+When you have logged into the software, you are welcomed by the _project overview_ , which you can see in Fig. 2 and Fig. 3. In this view you have an overview of your existing projects, which you can access by clicking "open" and change project information like the name or members for instance. You also have the possibilty to create new projects by clicking on the "new project" button. You can also toggle between dark and light mode by clicking on the sun/moon icon in the top right corner. 
+
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProjectOverview.png)
 <strong><em>Fig. 2: Project Overview (Dark Mode)</em></strong></p>
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/lighteMode_ProjectOverview.png)
 <strong><em>Fig. 3: Project Overview (Light Mode)</em></strong></p>
-
-
-<p> When you have logged into the software, you are welcomed by the _project overview_, which you can see in Fig. 2 and Fig. 3. In this view you have an overview of your existing projects, which you can access by clicking "open" and change project information like the name or members for instance. You also have the possibilty to create new projects by clicking on the "new project" button. </p>  
-
 
 ----------------
 <!-- MANAGE PROJECT -->
