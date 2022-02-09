@@ -125,16 +125,7 @@ TODO:
 Javascript 
 CSS 
 HTML
-
 Framework -> React 
-
-
-#### Testing
-
-TODO: Ausformulieren
-Unit Tests (J-Unit)
-Integration Tests
-Automatisierung durch CI/CD?
 
 
 ### Technology Stack
