@@ -68,10 +68,6 @@ In this software each project has products, which is represented as the **projec
 
 The **product_rating_entity** table links answers, comments and scores to rating from **ratings_entity** table and links both to a product. So changes on the answers would not affect a rating entity itself but product_rating entity.
 
-### Implementation
-
-TODO: Auf die genaue Implementation eingehen
-
 <h4>Backend</h4>
 
 <p>The Backend is built in a Microservice Architecture style with Spring Boot, which are listed as follows:
