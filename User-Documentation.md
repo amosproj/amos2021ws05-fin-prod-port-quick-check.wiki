@@ -51,14 +51,10 @@ If you have opened an existing project, your next view is the _manage project_ p
 <!-- PRODUCT OVERVIEW -->
 ## Product Overview
 
-By clicking on the product area in the last view, you are getting forwarded to the _product overview_, where you have an insight in your different financial products of your project. You can also add product variants to your product and edit or delete them. A variant for the product Credit is Credit Standard or Credit Flex for instance. From this screen on it is possible to start the economical and the complexity evaluation for a product and its variants. We will start with the economical evaluation in the next view. 
+By clicking on the product area in the last view, you are getting forwarded to the _product overview_, where you have an insight in your different financial products of your project. You can also add product variants to your product and edit or delete them. A variant for the product Credit is Credit Standard or Credit Flex for instance. From this screen on it is possible to start the economical and the complexity evaluation for a product and its variants. We will start with the _economical evaluation_ in the next view. 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProductOverview.png)
 <strong><em>Fig. 5: Product Overview</em></strong></p>
-
-- Delete Product
-- Add Product
-
 
 ----------------
 <!-- ECONOMIC EVALUATION -->
