@@ -136,7 +136,7 @@ Wie wird aufs Backend zugegriffen?
 
 ### UI Framework 
 
-We used Chakra UI to implement the above mentioned components in frontend. Chakra UI is a component library which provides React components using Chakra UI's default CSS styles. It offers basic building blocks such as Buttons, TextAreas and Flex boxes. Further information about Chakra UI can be found [here](https://www.chakra-ui.com)
+We used Chakra UI to implement the above mentioned components in frontend. Chakra UI is a component library which provides React components using Chakra UI's default CSS styles. It offers basic building blocks such as Buttons, TextAreas and Flex boxes. Further information about Chakra UI can be found [here](https://www.chakra-ui.com).
 
 ## Technology Stack
 
