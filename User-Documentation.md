@@ -60,7 +60,7 @@ By clicking on the product area in the last view, you are getting forwarded to t
 <!-- ECONOMIC EVALUATION -->
 ## Economic Evaluation
 
-In Fig. 6 & Fig. 7 you can see the _economical rating_ page. A questionnaire of economic impact factors (margin, credit volume or demand..) get answered and rated (high, medium, low) by the user. It is also possible to leave some comments to explain the conducted rating or leave a reminder. If all questions are answered you can go back to the _product overview_ and start the _complexity evaluation_, witch can be seen in the Fig. 8. 
+In Fig. 6 & Fig. 7 you can see the _economical rating_ page. A questionnaire of economic impact factors (margin, credit volume or demand..) get answered and rated (high, medium, low) by the user. It is also possible to leave some comments to explain the conducted rating or leave a reminder. If all questions are answered you can go back to the _product overview_ and start the _complexity evaluation_ (Fig. 8). 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Economic%20Evaluation.png)
 <strong><em>Fig. 6: Economic Evaluation (1)</em></strong></p>
@@ -70,6 +70,8 @@ In Fig. 6 & Fig. 7 you can see the _economical rating_ page. A questionnaire of 
 ----------------
 <!-- COMPLEXITY EVALUATION -->
 ## Complexity Evaluation
+
+In this screen you can see the different questions regarding the _complexity_ of a product/product variant. The answers get inserted by the user or the consultant. The structure of the questionnaire is just the same as the _economical evaluation_.
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/complexity.png)
 <strong><em>Fig. 8: Complexity Evaluation</em></strong></p>
