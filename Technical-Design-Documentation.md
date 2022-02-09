@@ -76,11 +76,11 @@ TODO: Auf die genaue Implementation eingehen
 | Rating Service | Handles the ratings. You can get all ratings here or get a rating for a specific rating area.
 | User Service | Handles the user management, like create or delete a user, finding a user or update the users email address and password
 
-<p> **Backend UML-Diagram** </p>
-![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/uml-backend.png)
 
 </p>
 
+<p> **Backend UML-Diagram** </p>
+![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/uml-backend.png)
 
 <h4>Frontend</h4>
 
