@@ -51,7 +51,7 @@ If you have opened an existing project, your next view is the _manage project_ p
 <!-- PRODUCT OVERVIEW -->
 ## Product Overview
 
-By clicking on the product area in the last view, you are getting forwarded to the _product overview_, where you have an insight in your different financial products of your project. You can also add product variants to your product and edit or delete them. A variant for the product Credit is Credit Standard or Credit Flex for instance. From this screen on it is possible to start the _economic_ and the _complexity evaluation_ for a product and its variants. We will start with the _economic evaluation_ in the next view. 
+By clicking on the product area in the last view, you are getting forwarded to the _product overview_, where you have an insight in your different financial products of your project. You can also add product variants to your product and edit or delete them. A variant for the product Credit is Credit Standard or Credit Flex for instance. From this screen on it is possible to start the _economic_ and the _complexity evaluation_ for a product and its variants. We will start with the _economic evaluation_ in the next view. It is also possible to click on the "evaluation" button and see an overview about your inserted questions from complexity and economic evaluation (Fig. 9). 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProductOverview.png)
 <strong><em>Fig. 5: Product Overview</em></strong></p>
@@ -71,7 +71,7 @@ In Fig. 6 & Fig. 7 you can see the _economical rating_ page. A questionnaire of 
 <!-- COMPLEXITY EVALUATION -->
 ## Complexity Evaluation
 
-In this screen you can see the different questions regarding the _complexity_ of a product/product variant. The answers get inserted by the user or the consultant. The structure of the questionnaire is just the same as the _economical evaluation_.
+In this screen you can see the different questions regarding the _complexity_ of a product/product variant. The answers get inserted by the user or the consultant. The structure of the questionnaire is just the same as the _economical evaluation_. When you have finished answering the questions you can click on the "save" button at the bottom of the page, so that you are directed to the _product overview_ again.
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/complexity.png)
 <strong><em>Fig. 8: Complexity Evaluation</em></strong></p>
@@ -80,6 +80,8 @@ In this screen you can see the different questions regarding the _complexity_ of
 
 <!-- OVERVIEW ECONOMIC & COMPLEXITY EVALUATION -->
 ## Overview Economic and Complexity Evaluation
+
+When you have clicked on "evaluation" in the _product overview_ (Fig. 5) you are forwarded to the _Economic and Complexity Evaluation Overview_. Here you have an overview about the inserted answers from both _economical_ and _complexity_ evaluation and also what rating was conducted. 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/%C3%9Cbersicht%20Complexity%20und%20Economic.png)
 <strong><em>Fig. 9: Overview Economic and Complexity Evaluation</em></strong></p>
