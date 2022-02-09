@@ -41,7 +41,7 @@ The micro-service architecture and fully containerization of each service improv
 
 #### Code Components
 
-<br>
+
 | Component | Description |
 | ------------- | ------------- |
 | Product | |
@@ -50,6 +50,8 @@ The micro-service architecture and fully containerization of each service improv
 | Review | | 
 | Score | |
 | ComplexityDriver | |
+
+
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
@@ -103,9 +105,6 @@ Own Classes:
 | ProductRatingId | ProductEntity product, RatingEntity rating | Serializable class to identify Rating with a hash Code (see Rating) |
 | Role | CLIENT, PROJECT_MANAGER, ADMIN | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. (see User) | 
 
-
-
-
 </p>
 
 ![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/backend_UML_compackt.png)
@@ -129,8 +128,6 @@ This directory has the following contents:
 |`/utils`       | Contains three JavaScript files: <ul> <li> `apiClient.js` -- The api client used to commicate with the backend </li> <li> `const.js` -- Constants used by the application </li> <li>`notifications.js` -- Function to show toast message to the user</li> </ul> |
 |`store.js`    | Contains JavaScript file responsible for state management based on the easy-peasy library. |
 
-
-Wie wird aufs Backend zugegriffen? 
 
 ### State Management
 
