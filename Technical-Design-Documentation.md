@@ -131,10 +131,10 @@ This directory has the following contents:
 
 
 ### API client
-To communicate with the backend Wretch is used. Wretch is a wrapper for fetch and provides simplified handling of API communication e.g. processing a request body or managing request errors. The Wretch documentation is provided [here](https://github.com/elbywan/wretch)
+To communicate with the backend Wretch is used. Wretch is a wrapper for fetch and provides simplified handling of API communication e.g. processing a request body or managing request errors. The Wretch documentation is provided [here](https://github.com/elbywan/wretch).
 
 ### State Management
-For state management the Easy Peasy library was used. Easy Peasy is an abstraction of Redux, an open-source JavaScript library for managing and centralizing application state. Easy Peasy's core concepts include hooks and methods such as store, state or actions whereas the letter is used to update the application store. Further information about Easy Peasy can be found on their [webpage](https://easy-peasy.vercel.app/)
+For state management the Easy Peasy library was used. Easy Peasy is an abstraction of Redux, an open-source JavaScript library for managing and centralizing application state. Easy Peasy's core concepts include hooks and methods such as store, state or actions whereas the letter is used to update the application store. Further information about Easy Peasy can be found on their [webpage](https://easy-peasy.vercel.app/).
 
 ### UI Framework 
 
