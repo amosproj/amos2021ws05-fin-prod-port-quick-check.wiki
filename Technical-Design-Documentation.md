@@ -27,11 +27,9 @@ Projekt  | A Projekt has one or many Produkte; Each Projekt has 1-n Produktberei
 User  | A User is ther overall class for Consultant, Admin and Project Manager
 Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine the economical complexity of Produkt or a Produktvariante; This value is displayed in the inner piechart ring
 
-## Architecture & Design Principles
+## Software Architecture Diagrams
 
-### Software Architecture Diagrams
-
-#### Runtime Components
+### Runtime Components
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/runtime-components.png)
 
@@ -39,7 +37,7 @@ The runtime components of the software consists of a frontend, backend and the d
 
 The micro-service architecture and fully containerization of each service improves the reliability and maintainability. So it es possible to restart and malfunctioning service, change the database on the fly or even deploy more units of service the deal with high demand of a service. Further, the REST API which relies on well know and widely used interfaces and protocols is an ideal foundation of this web service.  
 
-#### Code Components
+### Code Components
 
 <br>
 | Component | Description |
@@ -51,7 +49,7 @@ The micro-service architecture and fully containerization of each service improv
 | Score | |
 | ComplexityDriver | |
 
-#### Data Model
+### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
 
 In this chapter we will focus on the data model of the database. It's easy to see that the Entity classes and the structure of the database are alike since these classes are used to fill data into the database. 
