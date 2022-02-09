@@ -82,6 +82,12 @@ TODO: Auf die genaue Implementation eingehen
 | ProjectDto | int projectID, UUID creatorID, String projectName, List<ProjectUserDto> members, List<ProductAreaDto> productAreas | contains Data about Project |
 | ProjectUserDto | public UUID userID, String userName, String userEmail, Role role | contaisn Data of Project User ( see ProjectUserDto in ProjectDto) |
 | ProductDto | int  productID, String productName, ProductAreaDto, int projectID, int parentID, float progressComplexity, float progressEconomic, List<ProductRatingDto> ratings, List<ProductDto> productVariations, String comment, List<String> resources | contains data about a product or a product variation |
+| ProductAreaDto | int id, String name, String category | describes Area of Product (see ProductDto) |
+| ProductRatingDto | int ratingID, RatingDto rating | contains rating of a Product (see ProductDto) | 
+| RatingDto | int id, String criterion, String category, RatingArea ratingArea | explizit Rating of a Product (see ProductRatingDto) |
+| ResultDto | int productID, String productName, List<ProductRatingDto> ratings, ScoreDto[] scores, int[] counts | contains "analyze" results |
+| ScoreDto | Score score, int count | contains explicit score data (see ResultDto) |
+
 
 </p>
 
