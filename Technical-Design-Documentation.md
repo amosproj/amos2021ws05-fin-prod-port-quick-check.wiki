@@ -127,14 +127,14 @@ In the following list you can see the projects underlying technology stack. It i
 2. **Frameworks**
 * _React (Frontend)_: Is an open-source frontend framework that is based on JavaScript. 
 * _Spring Boot (Backend)_: Spring Boot is an open-source java framework used for a microservice architecture. 
-
+* _Hibernate (Backend)_: Is an object–relational mapping tool, which provides a framework for mapping an object-oriented domain model to a relational database.
 
 3. **Version Control Software**
 * _Git_: Git is a distributed version control system with the aim to help our group to develop the software together.
 * _GitHub_: GitHub is the place where our repository lays. It is a provider for hosting software development and version control using Git.
 
 4. **Database System**
-* _HyperSQL_: Is a relational database system written in Java. 
+* _MySQL_:  Is a fully managed database service to deploy cloud-native applications written in C++.
 
 5. **CI/CD-Tools**
 * _GitHub Actions_: Is a continuous integration and continuous delivery platform, which automates building, testing and the development. 
