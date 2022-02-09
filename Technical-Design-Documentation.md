@@ -41,7 +41,7 @@ The micro-service architecture and fully containerization of each service improv
 
 #### Code Components
 
-
+<br>
 | Component | Description |
 | ------------- | ------------- |
 | Product | |
@@ -50,8 +50,6 @@ The micro-service architecture and fully containerization of each service improv
 | Review | | 
 | Score | |
 | ComplexityDriver | |
-
-
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
@@ -105,6 +103,9 @@ Own Classes:
 | ProductRatingId | ProductEntity product, RatingEntity rating | Serializable class to identify Rating with a hash Code (see Rating) |
 | Role | CLIENT, PROJECT_MANAGER, ADMIN | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. (see User) | 
 
+
+
+
 </p>
 
 ![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/backend_UML_compackt.png)
@@ -129,7 +130,10 @@ This directory has the following contents:
 |`store.js`    | Contains JavaScript file responsible for state management based on the easy-peasy library. |
 
 
+Wie wird aufs Backend zugegriffen? 
+
 ### State Management
+For state management the Easy Peasy library was used. Easy Peasy is an abstraction of Redux, an open-source JavaScript library for managing and centralizing application state. Easy Peasy's core concepts include hooks and methods such as store, state or actions whereas the letter is used to update the application store. Further information about Easy Peasy can be found on their [webpage](https://easy-peasy.vercel.app/)
 
 ### UI Framework 
 
