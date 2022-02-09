@@ -58,11 +58,5 @@ The build command causes springboot to restart within the container and apply yo
         2. ```mvn test -Dtest=classname``` to run all tests within classname
         3. ```mvn test -Dtest=classname#method``` to run a single method within classname
 
-
-
-
-- Docker
-    - 3 Container (Backend, Frontend, Datenbank) 
-    - Deployment der einzelnen Container
-- CORS Config
-    - Beschreibung 
+### CORS Configuration 
+We used a CORS configuration for defining rules for identification of origins. These origins are allowing access to our buckets 
