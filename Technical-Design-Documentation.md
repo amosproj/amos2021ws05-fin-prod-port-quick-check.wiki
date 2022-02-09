@@ -98,9 +98,9 @@ Own Classes:
 
 | Class | Attributes | Description |
 | ------------- | ------------- | ------------- |
-| Score | int value | Enum can be "HOCH, "Mittel" "GERING". Used for Rating |
-| ProductRatingId | ProductEntity product, RatingEntity rating | Serializable class to identify Rating with a hash Code |
-| Role | CLIENT, PROJECT_MANAGER, ADMIN | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. | 
+| Score | int value | Enum can be "HOCH, "Mittel" "GERING". Used for Rating. (see Rating) |
+| ProductRatingId | ProductEntity product, RatingEntity rating | Serializable class to identify Rating with a hash Code (see Rating) |
+| Role | CLIENT, PROJECT_MANAGER, ADMIN | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. (see User) | 
 
 
 
