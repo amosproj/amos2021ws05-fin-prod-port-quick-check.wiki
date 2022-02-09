@@ -113,7 +113,22 @@ Own Classes:
 ## Frontend
 
 React
-   - Components
+The frontend is built with the React framework, a javascript framework for building web applications.
+
+The root location for the frontend source code is`/frontend/src`
+
+This directory has the following contents:
+
+|Subdirectory|Description    |
+| ---        |---            |
+|`App.jsx`     | App.jsx is the root Component of our React application. It mainly acts as a container for all other pages of our application. |
+|`index.js`    | index.js is the entrypoint to our application. It renderes the App.jsx component. |
+|`/components`  | Contains reusable React components we implemented to be used across the project (e.g. the menu bar).|
+|`/pages`       | Contains all components specific to a single page. For example, all components specific to the result page are contained in `/src/resultPage` |
+|`/styles`      |Contains JavaScript files determining CSS styles for reusable components. The style definitions extend the standard ChakraUI themes.| 
+|`/utils`       | Contains three JavaScript files: <ul> <li> `apiClient.js` -- The api client used to commicate with the backend </li> <li> `const.js` -- Constants used by the application </li> <li>`notifications.js` -- Function to show toast message to the user</li> </ul> |
+|`store.js`    | Contains JavaScript file responsible for state management based on the easy-peasy library. |
+
 
 Wie wird aufs Backend zugegriffen? 
 
