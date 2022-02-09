@@ -91,6 +91,8 @@ When you have clicked on "evaluation" in the _product overview_ (Fig. 5) you are
 <!-- RESULTS -->
 ## Results
 
+The _result view_ is the core of the software. The result charts get calculated based on the inserted data from _economic and complexity evaluation_ for each product. When you scroll down you can see a legend for the graphs and you can see the sources, where your information comes from. 
+
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ResultsPage.png)
 <strong><em>Fig. 10: Result Page</em></strong></p>
 
