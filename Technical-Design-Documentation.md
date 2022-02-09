@@ -64,7 +64,7 @@ In this software each project has products, which is represented as the **projec
 
 The **product_rating_entity** table links answers, comments and scores to rating from **ratings_entity** table and links both to a product. So changes on the answers would not affect a rating entity itself but product_rating entity.
 
-<h4>Backend</h4>
+## Backend
 
 <p>The Backend is built in a Microservice Architecture style with Spring Boot, which are listed as follows:
 
@@ -110,7 +110,7 @@ Own Classes:
 
 ![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/backend_UML_compackt.png)
 
-<h4>Frontend</h4>
+## Frontend
 
 
 
