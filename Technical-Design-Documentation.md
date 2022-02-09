@@ -124,7 +124,7 @@ Wie wird aufs Backend zugegriffen?
 
 State Management
 
-# UI Framework 
+### # UI Framework 
 
 We used Chakra UI to implement the above mentioned components in frontend. Chakra UI is a component library that gave us the building blocks to build our software architecture
 
