@@ -45,14 +45,14 @@ The micro-service architecture and fully containerization of each service improv
 #### Code Components
 
 <br>
-| Component | Description |
-| ------------- | ------------- |
-| Product | |
-| ProductArea | |
-| Project | |
-| Review | | 
-| Score | |
-| ComplexityDriver | |
+| Component | Description |  
+| ------------- | ------------- |  
+| Product | |  
+| ProductArea | |  
+| Project | |  
+| Review | |   
+| Score | |  
+| ComplexityDriver | |  
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
@@ -140,7 +140,11 @@ In the following list you can see the projects underlying technology stack. It i
 
 2. **Frameworks**
 * _React (Frontend)_: Is an open-source frontend framework that is based on JavaScript. 
+* _Chakra UI (Frontend)_: A component library providing customizable components for react.
 * _Spring Boot (Backend)_: Spring Boot is an open-source java framework used for a microservice architecture. 
+
+
+
 
 3. **Version Control Software**
 * _Git_: Git is a distributed version control system with the aim to help our group to develop the software together.
