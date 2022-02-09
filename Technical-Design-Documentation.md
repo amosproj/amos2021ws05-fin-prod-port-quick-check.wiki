@@ -7,7 +7,7 @@
 
 This technical design documentation provides information on the architectural design decisions of the product. It will illustrate the components of the system and their relation with each other. Users of the software will gain an understanding of how the product works as well as understand the front- and backend architecture decisions.
 
-First the architecture and data model will be discussed and afterwards it will go more into detail about the implementation of certain components and which technology was used. 
+First, the architecture and data model will be discussed and afterwards it will go more into detail about the implementation of certain components and which technology was used. 
 
 ## Terminology 
 Here you can find some terms that are used in this documentation.
@@ -45,14 +45,14 @@ The micro-service architecture and fully containerization of each service improv
 #### Code Components
 
 <br>
-| Component | Description |  
-| ------------- | ------------- |  
-| Product | |  
-| ProductArea | |  
-| Project | |  
-| Review | |   
-| Score | |  
-| ComplexityDriver | |  
+| Component | Description |
+| ------------- | ------------- |
+| Product | |
+| ProductArea | |
+| Project | |
+| Review | | 
+| Score | |
+| ComplexityDriver | |
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
@@ -90,7 +90,7 @@ DTO's (Data Transfer Objects) are used to send Data between Backend and Frontend
 | ProductDto | int  productID, String productName, ProductAreaDto, int projectID, int parentID, float progressComplexity, float progressEconomic, List<ProductRatingDto> ratings, List<ProductDto> productVariations, String comment, List<String> resources | contains data about a product or a product variation |
 | ProductAreaDto | int id, String name, String category | describes Area of Product (see ProductDto) |
 | ProductRatingDto | int ratingID, RatingDto rating | contains rating of a Product (see ProductDto) | 
-| RatingDto | int id, String criterion, String category, RatingArea ratingArea | explizit Rating of a Product (see ProductRatingDto) |
+| RatingDto | int id, String criterion, String category, RatingArea ratingArea | explicit Rating of a Product (see ProductRatingDto) |
 | ResultDto | int productID, String productName, List<ProductRatingDto> ratings, ScoreDto[] scores, int[] counts | contains "analyze" results |
 | ScoreDto | Score score, int count | contains explicit score data (see ResultDto) |
 
@@ -140,11 +140,7 @@ In the following list you can see the projects underlying technology stack. It i
 
 2. **Frameworks**
 * _React (Frontend)_: Is an open-source frontend framework that is based on JavaScript. 
-* _Chakra UI (Frontend)_: A component library providing customizable components for react.
 * _Spring Boot (Backend)_: Spring Boot is an open-source java framework used for a microservice architecture. 
-
-
-
 
 3. **Version Control Software**
 * _Git_: Git is a distributed version control system with the aim to help our group to develop the software together.
