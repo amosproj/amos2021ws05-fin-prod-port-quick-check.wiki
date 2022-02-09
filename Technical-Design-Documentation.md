@@ -59,6 +59,10 @@ In this software each project has products, which is represented as the **projec
 
 The **product_rating_entity** table links answers, comments and scores to rating from **ratings_entity** table and links both to a product. So changes on the answers would not affect a rating entity itself but product_rating entity.
 
+### Implementation
+
+TODO: Auf die genaue Implementation eingehen
+
 <h4>Backend</h4>
 
 <p>The Backend is built in a Microservice Architecture style with Spring Boot, which are listed as follows:
@@ -71,7 +75,7 @@ The **product_rating_entity** table links answers, comments and scores to rating
 | Project Service | Handles the projects. You can create projects, find & update projects or get shown all projects here. 
 | Rating Service | Handles the ratings. You can get all ratings here or get a rating for a specific rating area.
 | User Service | Handles the user management, like create or delete a user, finding a user or update the users email address and password
-
+<br>
 DTO's (Data Transfer Objects) are used to send Data between Backend and Frontend.
 
 | DTO | Attributes | Description |
@@ -85,6 +89,18 @@ DTO's (Data Transfer Objects) are used to send Data between Backend and Frontend
 | RatingDto | int id, String criterion, String category, RatingArea ratingArea | explizit Rating of a Product (see ProductRatingDto) |
 | ResultDto | int productID, String productName, List<ProductRatingDto> ratings, ScoreDto[] scores, int[] counts | contains "analyze" results |
 | ScoreDto | Score score, int count | contains explicit score data (see ResultDto) |
+
+<br>
+Entity's are used to save Data in Database. DTO's and Entity's are quit similar in Attributes and Description. 
+<br>
+Own Classes:
+| Class | Attributes | Description |
+| ------------- | ------------- | ------------- |
+| Score | int value | Enum can be "HOCH, "Mittel" "GERING". Used for Rating |
+| ProductRatingId | ProductEntity product, RatingEntity rating | Serializable class to identify Rating with a hash Code |
+| Role | | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. | 
+
+
 
 
 </p>
@@ -123,14 +139,14 @@ In the following list you can see the projects underlying technology stack. It i
 2. **Frameworks**
 * _React (Frontend)_: Is an open-source frontend framework that is based on JavaScript. 
 * _Spring Boot (Backend)_: Spring Boot is an open-source java framework used for a microservice architecture. 
-* _Hibernate (Backend)_: Is an object–relational mapping tool, which provides a framework for mapping an object-oriented domain model to a relational database.
+
 
 3. **Version Control Software**
 * _Git_: Git is a distributed version control system with the aim to help our group to develop the software together.
 * _GitHub_: GitHub is the place where our repository lays. It is a provider for hosting software development and version control using Git.
 
 4. **Database System**
-* _MySQL_:  Is a fully managed database service to deploy cloud-native applications written in C++.
+* _HyperSQL_: Is a relational database system written in Java. 
 
 5. **CI/CD-Tools**
 * _GitHub Actions_: Is a continuous integration and continuous delivery platform, which automates building, testing and the development. 
