@@ -42,6 +42,8 @@ When you have logged into the software, you are welcomed by the _project overvie
 <!-- MANAGE PROJECT -->
 ## Manage Project
 
+If you have opened an existing project, your next view is the _manage project_ page. Here you can change the project name, add members to your project and allocate their roles. You can also add product areas (kredit, payment & costumer) to your project. 
+
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ManageProject.png)
 <strong><em>Fig. 4: Manage Project Overview</em></strong></p>
 
