@@ -112,7 +112,7 @@ Own Classes:
 
 ## Frontend
 
-React
+### React
 The frontend is built with the React framework, a javascript framework for building web applications.
 
 The root location for the frontend source code is`/frontend/src`
