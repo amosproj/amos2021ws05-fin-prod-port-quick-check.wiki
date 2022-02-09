@@ -79,8 +79,7 @@ TODO: Auf die genaue Implementation eingehen
 
 </p>
 
-
-![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/uml-backend.png)
+![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/backend_UML_compackt.png)
 
 <h4>Frontend</h4>
 
