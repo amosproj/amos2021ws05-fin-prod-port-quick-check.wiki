@@ -76,6 +76,8 @@ TODO: Auf die genaue Implementation eingehen
 | Rating Service | Handles the ratings. You can get all ratings here or get a rating for a specific rating area.
 | User Service | Handles the user management, like create or delete a user, finding a user or update the users email address and password
 
+DTO's (Data Transfer Objects) are used to send Data between Backend and Frontend.
+
 | DTO | Attributes | Description |
 | ------------- | ------------- | ------------- |
 | UserDto | UUID userID , String userEmail, String userName, String password | contains Data about User |
