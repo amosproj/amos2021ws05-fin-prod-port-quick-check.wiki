@@ -112,8 +112,6 @@ Own Classes:
 
 ## Frontend
 
-
-
 React
    - Components
 
@@ -125,7 +123,7 @@ UI Framework
 
 We used Chakra UI to implement the above mentioned components in frontend. Chakra UI is a component library that gave us the building blocks to build our frontend software architecture
 
-### Technology Stack
+## Technology Stack
 
 In the following list you can see the projects underlying technology stack. It is a combination of the technologies, which we have used to build and run the application. To be more accurate it displays our used programming languages, front- and backend frameworks, software applications and our database decision.
 
