@@ -45,6 +45,15 @@ The micro-service architecture and fully containerization of each service improv
 #### UML Diagram of Code Components
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
+<br>
+| Component | Description |
+| ------------- | ------------- |
+| Product | |
+| ProductArea | |
+| Project | |
+| Review | | 
+| Score | |
+| ComplexityDriver | |
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
