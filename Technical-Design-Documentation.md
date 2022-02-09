@@ -42,9 +42,8 @@ The runtime components of the software consists of a frontend, backend and the d
 
 The micro-service architecture and fully containerization of each service improves the reliability and maintainability. So it es possible to restart and malfunctioning service, change the database on the fly or even deploy more units of service the deal with high demand of a service. Further, the REST API which relies on well know and widely used interfaces and protocols is an ideal foundation of this web service.  
 
-#### UML Diagram of Code Components
+#### Code Components
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/UML%20Diagram%20of%20Code%20Components.PNG)
 <br>
 | Component | Description |
 | ------------- | ------------- |
