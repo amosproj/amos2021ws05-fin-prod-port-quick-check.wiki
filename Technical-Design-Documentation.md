@@ -117,6 +117,17 @@ Own Classes:
 
 
 
+React
+   - Components
+
+Wie wird aufs Backend zugegriffen? 
+
+State Management
+
+UI Framework 
+
+
+
 ### Technology Stack
 
 In the following list you can see the projects underlying technology stack. It is a combination of the technologies, which we have used to build and run the application. To be more accurate it displays our used programming languages, front- and backend frameworks, software applications and our database decision.
@@ -130,7 +141,6 @@ In the following list you can see the projects underlying technology stack. It i
 2. **Frameworks**
 * _React (Frontend)_: Is an open-source frontend framework that is based on JavaScript. 
 * _Spring Boot (Backend)_: Spring Boot is an open-source java framework used for a microservice architecture. 
-
 
 3. **Version Control Software**
 * _Git_: Git is a distributed version control system with the aim to help our group to develop the software together.
