@@ -51,7 +51,7 @@ If you have opened an existing project, your next view is the _manage project_ p
 <!-- PRODUCT OVERVIEW -->
 ## Product Overview
 
-By clicking on the product area in the last view, you are getting forwarded to the _product overview_, where you have an insight in your different financial products of your project. You can also add product variants to your product and edit or delete them. A variant for the product Credit is Credit Standard or Credit Flex for instance. From this screen on it is possible to start the economical and the complexity evaluation for a product and its variants. We will start with the _economical evaluation_ in the next view. 
+By clicking on the product area in the last view, you are getting forwarded to the _product overview_, where you have an insight in your different financial products of your project. You can also add product variants to your product and edit or delete them. A variant for the product Credit is Credit Standard or Credit Flex for instance. From this screen on it is possible to start the _economic_ and the _complexity evaluation_ for a product and its variants. We will start with the _economic evaluation_ in the next view. 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/ProductOverview.png)
 <strong><em>Fig. 5: Product Overview</em></strong></p>
@@ -60,6 +60,7 @@ By clicking on the product area in the last view, you are getting forwarded to t
 <!-- ECONOMIC EVALUATION -->
 ## Economic Evaluation
 
+In Fig. 6 & Fig. 7 you can see the _economical rating_ page. A questionnaire of economic impact factors (margin, credit volume or demand..) get answered and rated (high, medium, low) by the user. It is also possible to leave some comments to explain the conducted rating or leave a reminder. If all questions are answered you can go back to the _product overview_ and start the _complexity evaluation_, witch can be seen in the Fig. 8. 
 
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/Economic%20Evaluation.png)
 <strong><em>Fig. 6: Economic Evaluation (1)</em></strong></p>
