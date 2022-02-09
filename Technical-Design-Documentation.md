@@ -93,12 +93,14 @@ DTO's (Data Transfer Objects) are used to send Data between Backend and Frontend
 <br>
 Entity's are used to save Data in Database. DTO's and Entity's are quit similar in Attributes and Description. 
 <br>
+<br>
 Own Classes:
+
 | Class | Attributes | Description |
 | ------------- | ------------- | ------------- |
 | Score | int value | Enum can be "HOCH, "Mittel" "GERING". Used for Rating |
 | ProductRatingId | ProductEntity product, RatingEntity rating | Serializable class to identify Rating with a hash Code |
-| Role | | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. | 
+| Role | CLIENT, PROJECT_MANAGER, ADMIN | Enum can be "CLIENT", "PROJECT_MANAGER", "ADMIN". Defines role of a User. | 
 
 
 
