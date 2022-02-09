@@ -115,12 +115,9 @@ Own Classes:
 
 <h4>Frontend</h4>
 
-TODO: 
 
-Javascript 
-CSS 
-HTML
-Framework -> React 
+
+
 
 
 ### Technology Stack
