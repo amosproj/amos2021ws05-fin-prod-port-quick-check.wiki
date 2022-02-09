@@ -41,7 +41,6 @@ The micro-service architecture and fully containerization of each service improv
 
 #### Code Components
 
-<br>
 | Component | Description |
 | ------------- | ------------- |
 | Product | |
