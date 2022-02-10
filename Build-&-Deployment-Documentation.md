@@ -27,7 +27,7 @@ This command builds and starts the following three containers:
 
 ##### frontend
 * Description: Webserver that hosts the quickcheck website.
-* Base image: `nginx`
+* Base image: `nginx:alpine`
 * Access URL: `http://localhost:3000`
 ## Development Environment
 
