@@ -33,7 +33,7 @@ Gesamteinschätzung wirtschaftliche Bewertung  | This value is used to determine
 
 #### Runtime Components
 
-![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/runtime-components.png)
+![grafik](https://user-images.githubusercontent.com/92667035/153314199-31c16c66-6ea5-4d7f-80d0-6dbacb091fb7.png)
 
 The runtime components of the software consists of a frontend, backend and the database service. These three components are fully containerized with docker. The communication between front- and backend takes place over a REST API, which definition can be found below. In the current version of the software the backend communicates directly with database via a spring libary. The backend is written in java and has and in REST API is integrated in this service through spring boot. The fronted is based on Javascript and React. 
 
@@ -41,7 +41,6 @@ The micro-service architecture and fully containerization of each service improv
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
-![](https://i.imgur.com/oOhSdMj.png)
 
 In this chapter we will focus on the data model of the database. It's easy to see that the Entity classes and the structure of the database are alike since these classes are used to fill data into the database. 
 
@@ -146,7 +145,7 @@ In the following list you can see the projects underlying technology stack. It i
 * _GitHub_: GitHub is the place where our repository lays. It is a provider for hosting software development and version control using Git.
 
 4. **Database System**
-* _HyperSQL_: Is a relational database system written in Java. 
+* _MySQL_: Is a relational database system. 
 
 5. **CI/CD-Tools**
 * _GitHub Actions_: Is a continuous integration and continuous delivery platform, which automates building, testing and the development. 
