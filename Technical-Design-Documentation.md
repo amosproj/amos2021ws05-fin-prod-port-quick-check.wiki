@@ -96,7 +96,7 @@ Own Classes:
 
 </p>
 
-![](https://i.imgur.com/oOhSdMj.png)
+![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/backend_UML_compackt.png)
 
 ## Frontend
 
