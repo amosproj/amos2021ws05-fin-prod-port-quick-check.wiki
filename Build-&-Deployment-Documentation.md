@@ -47,17 +47,7 @@ Now, a browser window navigating to ```http://localhost:3000``` should pop up. I
 
 If additional packages are required navigate to the ```/frontend``` folder and run ```yarn add [package name]```.
 
-
-
---- 
-
-1. Open terminal and ```cd``` in root directory
-2. Run command ```docker compose up```
-
-By executing the last command, docker will create the following containers.
-* Container "database" is based on an image of a mysql:8 
-* Container "service" is based on an image of openjdk:11
-* Container "webserver" is based on an image of nginx
+### Backend
 
 ### Extending the service
 To be able to deploy your changes to the service you need to fire a build command within your IDE.
@@ -78,6 +68,3 @@ The build command causes springboot to restart within the container and apply yo
         1. ```mvn test``` to run all tests
         2. ```mvn test -Dtest=classname``` to run all tests within classname
         3. ```mvn test -Dtest=classname#method``` to run a single method within classname
-
-### CORS Configuration 
-We used a CORS configuration for defining rules for identification of origins. These origins are allowing access to our buckets 
