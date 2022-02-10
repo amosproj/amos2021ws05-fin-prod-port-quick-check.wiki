@@ -1,34 +1,36 @@
-<!-- INTRODUCTION -->
-## Introduction
-
-
 This page contains a guide on how to build and deploy the Quick Check software.
 
-<!-- PROJECT REPOSITORY -->
-## Project Repository
-
-### Repository ```service```
-* Controllers: handle http requests and responses 
-* DTOs (Data Transfer Objects): received from and send back to client, help us to create client specific views 
-* DB:
-    - Entities: represent a table in the DB 
-    - Repositories: interface to communicate with DB
-* Services: orchestra data transfer between client and DB (whatever needs to happen, happens in one of the services)
-
 <!-- BUILD PROCESS -->
-## Build Process
+## Build & Deployment Process
 
 
-<!-- DEPLOYMENT -->
-## Deployment for Development
-### Prerequisites
-Docker is used to isolate each service (i.e. mysql database, springboot application)
-that we are working on and to be able to develop across different environments.
 
-1. [Install Docker](https://docs.docker.com/get-docker/)
-2. Start Docker on your machine
+###  Prerequisites
 
-### Launch development container <a id="launchDevelopmentContainer"></a>
+* [Docker](https://docs.docker.com/get-docker/) is required to build and deploy our application.
+  
+###  Build
+To build and deploy our application, use command:
+> ```docker-compose up --build```
+
+
+
+This command builds and starts the following three containers:
+##### database
+* Description: SQL database to store and persist application data. 
+* Base image: `mysql:8`
+
+##### service
+* Description: Backend providing an interface to the data stored in the database through a web API. 
+* Base image: `openjdk:11`
+* Access URL: `http://localhost:8080`
+
+##### frontend
+* Description: Webserver that hosts the quickcheck website.
+* Base image: `nginx`
+* Access URL: `http://localhost:3000`
+
+--- 
 
 1. Open terminal and ```cd``` in root directory
 2. Run command ```docker compose up```
