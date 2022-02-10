@@ -41,6 +41,7 @@ The micro-service architecture and fully containerization of each service improv
 
 #### Data Model
 ![](https://github.com/amosproj/amos2021ws05-fin-prod-port-quick-check/blob/main/Documentation/db.png)
+![](https://i.imgur.com/oOhSdMj.png)
 
 In this chapter we will focus on the data model of the database. It's easy to see that the Entity classes and the structure of the database are alike since these classes are used to fill data into the database. 
 
@@ -96,15 +97,13 @@ Own Classes:
 
 </p>
 
-![](https://raw.githubusercontent.com/amosproj/amos2021ws05-fin-prod-port-quick-check/main/Documentation/backend_UML_compackt.png)
+![](https://i.imgur.com/oOhSdMj.png)
 
 ## Frontend
 
 ### React
 The frontend is built with the React framework, a javascript framework for building web applications.
-
-The root location for the frontend source code is`/frontend/src`
-
+The root location for the frontend source code is`/frontend/src`.
 This directory has the following contents:
 
 |Subdirectory|Description    |
