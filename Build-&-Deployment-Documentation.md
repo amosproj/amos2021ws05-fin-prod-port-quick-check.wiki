@@ -29,6 +29,25 @@ This command builds and starts the following three containers:
 * Description: Webserver that hosts the quickcheck website.
 * Base image: `nginx`
 * Access URL: `http://localhost:3000`
+## Development Environment
+
+### Frontend 
+For setting the development server up Node.js and Yarn is required:
+1. [Install Node.js](https://nodejs.org/en/download/)
+2. [Install Yarn](https://yarnpkg.com/getting-started/install#installing-the-latest-build-fresh-from-master)
+
+In order to be able to make changes to the frontend server we need to start frondend and backend containers separately. 
+
+**Note:** If you are setting up the development server initially, it is required to run ```cd frontend && yarn install``` first. Afterwards change back to the project root directory by using ```cd .. ```
+
+1. Run the backend containers by executing ```docker-compose up service```
+2. Run the frontend container by executing ```cd frontend && yarn start```
+
+Now, a browser window navigating to ```http://localhost:3000``` should pop up. If not navigate to this site manually to access the webserver.
+
+If additional packages are required navigate to the ```/frontend``` folder and run ```yarn add [package name]```.
+
+
 
 --- 
 
